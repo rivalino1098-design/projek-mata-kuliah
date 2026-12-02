@@ -1,0 +1,249 @@
+/* Menyamakan cara browser menghitung ukuran elemen. */
+* {
+    box-sizing: border-box;
+}
+
+/* Mengatur tampilan dasar halaman dan latar belakang. */
+body {
+    margin: 0;
+    padding: 42px 24px;
+    background: #f1f5f5;
+    color: #26323b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* Membatasi lebar konten dan memberi tampilan seperti kartu. */
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 32px 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(34, 52, 61, 0.1);
+}
+
+/* Mengatur judul utama halaman. */
+h1 {
+    margin: 0 0 22px;
+    color: #202a32;
+    font-size: 29px;
+    line-height: 1.25;
+}
+
+/* Gaya pesan informasi umum dan variasi statusnya. */
+.alert {
+    margin: 0 0 18px;
+    padding: 13px 16px;
+    border-radius: 5px;
+}
+
+.alert-success {
+    color: #245c39;
+    background: #d3edda;
+}
+
+.alert-error {
+    color: #842029;
+    background: #f8d7da;
+}
+
+.alert ul {
+    margin: 0;
+    padding-left: 21px;
+}
+
+.alert p {
+    margin: 0;
+}
+
+/* Gaya tombol dan variasi warna untuk setiap tindakan. */
+.button {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 5px;
+    color: #fff;
+    font: inherit;
+    font-size: 15px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: filter 0.15s ease;
+}
+
+.button:hover {
+    filter: brightness(0.92);
+}
+
+.button-primary {
+    background: #176b9b;
+}
+
+.add-button {
+    margin: 2px 0 20px;
+}
+
+.button-edit {
+    background: #f0ad22;
+}
+
+.button-delete {
+    background: #b52c3b;
+}
+
+.button-cancel {
+    background: #6c757d;
+}
+
+/* Menata pembungkus tabel agar dapat digulir jika terlalu lebar. */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Mengatur struktur tabel, jarak sel, dan efek sorot baris. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e3e7e9;
+    vertical-align: middle;
+}
+
+th {
+    color: #fff;
+    background: #2b3d4d;
+    white-space: nowrap;
+}
+
+tbody tr:hover {
+    background: #f8fafb;
+}
+
+.actions {
+    min-width: 142px;
+    white-space: nowrap;
+}
+
+.actions .button {
+    margin: 2px;
+}
+
+/* Memberi penanda visual untuk status mata kuliah. */
+.badge {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 20px;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.badge-active {
+    background: #218443;
+}
+
+.badge-inactive {
+    background: #b52c3b;
+}
+
+.empty-state {
+    padding: 24px;
+    text-align: center;
+}
+
+/* Mengatur lebar dan jarak elemen pada formulir. */
+.form-container {
+    max-width: 680px;
+}
+
+.form-card h1 {
+    margin-bottom: 20px;
+}
+
+/* Menata input, pilihan, fokus, dan susunan kolom formulir. */
+.form-group {
+    margin: 0 0 17px;
+    padding: 0;
+    border: 0;
+}
+
+.form-group > label,
+.form-group > legend {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 11px;
+    border: 1px solid #cbd2d8;
+    border-radius: 5px;
+    background: #fff;
+    color: #26323b;
+    font: 16px Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #176b9b;
+    outline: 2px solid rgba(23, 107, 155, 0.14);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.radio-label {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    margin: 3px 20px 3px 0;
+}
+
+/* Menata tombol tindakan pada bagian bawah formulir. */
+.form-actions {
+    display: flex;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+/* Menyesuaikan jarak dan ukuran tabel pada layar kecil. */
+@media (max-width: 700px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .container {
+        padding: 22px 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        min-width: 800px;
+    }
+}
+
+/* Menumpuk kolom formulir pada layar ponsel yang sempit. */
+@media (max-width: 460px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
